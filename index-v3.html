@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Md Mizanur Rahman — YouTube SEO & Digital Marketing Specialist</title>
+<meta name="description" content="YouTube SEO Specialist, Meta Ads Expert, Google Ads Specialist & Shopify Store Designer with 5+ years experience and 300+ projects completed.">
+<meta name="keywords" content="YouTube SEO, Meta Ads, Google Ads, Shopify, Digital Marketing, Freelancer Mizan, Bangladesh">
+<meta name="author" content="Md Mizanur Rahman">
+<meta property="og:title" content="Md Mizanur Rahman — YouTube SEO & Digital Marketing">
+<meta property="og:description" content="5+ years, 300+ projects, 100+ clients. YouTube SEO, Meta Ads, Google Ads, Shopify Design.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="images/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+  <link rel="apple-touch-icon" href="images/favicon.jpg">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --g:#00ff88;--g2:#00cc6a;--glow:rgba(0,255,136,.15);--glow2:rgba(0,255,136,.07);
+  --tr:0.4s cubic-bezier(.4,0,.2,1);
+  --fh:'Bebas Neue',sans-serif;--fb:'Space Grotesk',sans-serif;--fm:'JetBrains Mono',monospace;
+}
+[data-theme=dark]{
+  --bg:#020204;--bg2:#08090e;--bg3:#0d0f18;--bg4:#111420;
+  --brd:#1a1f2e;--brd2:rgba(0,255,136,.2);
+  --tx:#e8eaf0;--tx2:#6b7280;--tx3:#374151;
+  --sh:0 20px 60px rgba(0,0,0,.5);--glass:rgba(13,15,24,.6);
+}
+[data-theme=light]{
+  --bg:#f8f9fb;--bg2:#ffffff;--bg3:#f0f2f7;--bg4:#e8eaf2;
+  --brd:#dde1ec;--brd2:rgba(0,180,80,.25);
+  --tx:#0f1117;--tx2:#5a6276;--tx3:#9aa0b2;
+  --sh:0 8px 30px rgba(0,0,0,.08);--glass:rgba(255,255,255,.7);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:var(--fb);overflow-x:hidden;cursor:none;transition:background var(--tr),color var(--tr)}
+
+/* CURSOR */
+#cur{position:fixed;width:10px;height:10px;background:var(--g);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;transition:width .2s,height .2s}
+#cur-r{position:fixed;width:34px;height:34px;border:1px solid rgba(0,255,136,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:all .06s linear}
+
+/* SCROLL PROGRESS */
+#sb{position:fixed;top:0;left:0;height:2px;background:var(--g);z-index:9997;box-shadow:0 0 8px var(--g);transition:width .08s;width:0}
+
+/* COUNTRY BAR */
+#country-bar{display:none;background:var(--glow2);border-bottom:.5px solid var(--brd2);padding:.45rem 5%;font-family:var(--fm);font-size:.7rem;color:var(--g);letter-spacing:1px;text-align:center;position:relative;z-index:999;animation:fadeDown .6s ease forwards}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1rem 5%;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(24px);background:var(--glass);border-bottom:.5px solid var(--brd);transition:background var(--tr),border-color var(--tr)}
+.logo{font-family:var(--fh);font-size:1.5rem;color:var(--tx);letter-spacing:2px;text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.logo-img{width:32px;height:32px;object-fit:contain;border-radius:4px}
+.logo span{color:var(--g)}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{color:var(--tx2);text-decoration:none;font-size:.72rem;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;transition:color .3s;font-family:var(--fm)}
+.nav-links a:hover,.nav-links a.act{color:var(--g)}
+.nav-c{display:flex;align-items:center;gap:.8rem}
+.theme-btn{width:36px;height:20px;background:var(--brd);border:.5px solid var(--brd);border-radius:10px;cursor:none;position:relative;transition:background .3s;flex-shrink:0}
+.theme-btn::after{content:'';position:absolute;top:3px;left:3px;width:14px;height:14px;background:var(--g);border-radius:50%;transition:transform .3s}
+[data-theme=light] .theme-btn::after{transform:translateX(16px)}
+.hire-btn{background:var(--g);color:#020204;padding:.44rem 1.1rem;border-radius:2px;font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:all .3s;cursor:none;border:none;font-family:var(--fb);white-space:nowrap}
+.hire-btn:hover{box-shadow:0 0 20px var(--glow);transform:translateY(-1px)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:none;padding:.4rem;background:none;border:none}
+.ham span{display:block;height:1.5px;width:22px;background:var(--tx);transition:all .3s;transform-origin:center}
+.ham.open span:nth-child(1){transform:rotate(45deg) translate(4.5px,4.5px)}
+.ham.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.ham.open span:nth-child(3){transform:rotate(-45deg) translate(4.5px,-4.5px)}
+.mob-menu{display:none;position:fixed;top:60px;left:0;right:0;background:var(--bg2);border-bottom:.5px solid var(--brd);padding:1.5rem 5%;z-index:999}
+.mob-menu.open{display:block}
+.mob-menu a{display:block;padding:.7rem 0;color:var(--tx2);text-decoration:none;font-family:var(--fm);font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;border-bottom:.5px solid var(--brd);transition:color .2s}
+.mob-menu a:hover{color:var(--g)}
+
+/* SECTIONS */
+section{padding:6rem 5%;position:relative}
+.s-label{font-family:var(--fm);font-size:.68rem;color:var(--g);letter-spacing:3px;text-transform:uppercase;margin-bottom:.7rem;opacity:.8}
+.s-title{font-family:var(--fh);font-size:clamp(2.4rem,5.5vw,4.8rem);color:var(--tx);line-height:1;letter-spacing:2px}
+.s-title span{color:var(--g)}
+.s-sub{color:var(--tx2);font-size:.93rem;max-width:500px;line-height:1.75;margin-top:.6rem}
+.alt-bg{background:var(--bg2);transition:background var(--tr)}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:5rem;overflow:hidden}
+.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.h-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,255,136,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,255,136,.025) 1px,transparent 1px);background-size:55px 55px;animation:gp 5s ease-in-out infinite}
+[data-theme=light] .h-grid{background-image:linear-gradient(rgba(0,180,80,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,180,80,.04) 1px,transparent 1px)}
+@keyframes gp{0%,100%{opacity:.5}50%{opacity:1}}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+.b1{width:500px;height:500px;background:rgba(0,255,136,.055);top:-150px;right:-100px;animation:bf 9s ease-in-out infinite}
+.b2{width:400px;height:400px;background:rgba(0,80,200,.04);bottom:-200px;left:-80px;animation:bf 11s ease-in-out infinite reverse}
+[data-theme=light] .b1{background:rgba(0,200,100,.07)}
+@keyframes bf{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(25px,-15px) scale(1.04)}}
+.hero-wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center;width:100%}
+.hero-tag{display:inline-flex;align-items:center;gap:.5rem;background:var(--glow2);border:.5px solid var(--brd2);border-radius:20px;padding:.28rem .9rem;margin-bottom:1.2rem;font-size:.7rem;font-family:var(--fm);color:var(--g);letter-spacing:1px}
+.hero-tag::before{content:'';width:6px;height:6px;background:var(--g);border-radius:50%;animation:blink 1.5s ease-in-out infinite;flex-shrink:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.hero-name{font-family:var(--fh);font-size:clamp(2.8rem,7vw,7rem);line-height:.92;letter-spacing:2px;color:var(--tx)}
+.hero-name span{display:block;color:var(--g);text-shadow:0 0 40px rgba(0,255,136,.25)}
+[data-theme=light] .hero-name span{text-shadow:none}
+.hero-typed{font-family:var(--fm);font-size:1rem;color:var(--g);margin:1rem 0;min-height:1.5rem;display:flex;align-items:center;gap:.5rem}
+.hero-typed::before{content:'>';color:var(--tx3);font-size:.85rem}
+#typed{border-right:2px solid var(--g);padding-right:3px;animation:cb .7s step-end infinite}
+@keyframes cb{0%,100%{border-color:var(--g)}50%{border-color:transparent}}
+.hero-desc{color:var(--tx2);font-size:.9rem;line-height:1.85;max-width:440px;margin:.8rem 0 1.8rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn-p{background:var(--g);color:#020204;padding:.72rem 1.8rem;font-weight:700;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:all .3s;display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:none;font-family:var(--fb)}
+.btn-p:hover{box-shadow:0 0 28px rgba(0,255,136,.35);transform:translateY(-2px)}
+.btn-o{background:transparent;color:var(--g);padding:.72rem 1.8rem;font-weight:600;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border-radius:2px;border:1px solid var(--brd2);transition:all .3s;cursor:none;font-family:var(--fb)}
+.btn-o:hover{background:var(--glow);border-color:var(--g)}
+.hero-stats{display:flex;gap:2.5rem;margin-top:2.5rem;padding-top:2rem;border-top:.5px solid var(--brd)}
+.hs-num{font-family:var(--fh);font-size:2.4rem;color:var(--g);line-height:1}
+.hs-lbl{font-family:var(--fm);font-size:.62rem;color:var(--tx2);letter-spacing:2px;text-transform:uppercase;margin-top:.2rem}
+
+/* ── PROFILE CARD ── */
+.profile-card{position:relative;flex-shrink:0}
+.profile-img-box{width:250px;height:320px;background:var(--bg3);border:.5px solid var(--brd);border-radius:6px;overflow:hidden;position:relative;transition:border-color .3s}
+.profile-img-box:hover{border-color:rgba(0,255,136,.4)}
+
+/* The actual photo */
+.profile-photo{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top center;
+  display:block;
+  border-radius:5px;
+  transition:transform .5s cubic-bezier(.4,0,.2,1);
+}
+.profile-img-box:hover .profile-photo{transform:scale(1.03)}
+
+/* Scan line — preserved from original */
+.profile-scan{position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--g),transparent);animation:scan 3s ease-in-out infinite;opacity:.4;pointer-events:none;z-index:2}
+@keyframes scan{0%{top:0;opacity:0}20%{opacity:.6}80%{opacity:.6}100%{top:100%;opacity:0}}
+
+/* Glow ring — preserved */
+.p-glow{position:absolute;inset:-1px;border-radius:6px;border:1px solid var(--g);opacity:.3;animation:rp 3s ease-in-out infinite;pointer-events:none;z-index:3}
+@keyframes rp{0%,100%{opacity:.3}50%{opacity:.6;box-shadow:0 0 15px rgba(0,255,136,.2)}}
+
+/* Badge overlay */
+.p-badge{position:absolute;bottom:1rem;left:1rem;background:var(--glass);backdrop-filter:blur(10px);border:.5px solid var(--brd2);border-radius:3px;padding:.4rem .8rem;font-family:var(--fm);font-size:.6rem;color:var(--g);z-index:4}
+.exp-badge{position:absolute;top:1rem;right:-1.1rem;background:var(--g);color:#020204;padding:.45rem .75rem;font-family:var(--fh);font-size:1.2rem;letter-spacing:1px;border-radius:2px;box-shadow:0 0 18px rgba(0,255,136,.35);white-space:nowrap;z-index:4}
+
+/* MARQUEE */
+.mq-wrap{padding:1.5rem 0;border-top:.5px solid var(--brd);border-bottom:.5px solid var(--brd);overflow:hidden;background:var(--bg2);transition:background var(--tr)}
+.mq-track{display:flex;gap:2.5rem;animation:mq 22s linear infinite;width:max-content}
+.mq-track:hover{animation-play-state:paused}
+.mq-i{font-family:var(--fh);font-size:1rem;letter-spacing:3px;color:var(--tx2);white-space:nowrap;display:flex;align-items:center;gap:.8rem}
+.mq-i span{color:var(--g);font-size:.7rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:2.5rem}
+.about-p{color:var(--tx2);line-height:1.9;font-size:.88rem;margin-bottom:1.1rem}
+.about-p strong{color:var(--tx)}
+.stat-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.sc{background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:1.2rem .8rem;text-align:center;transition:all .3s;position:relative;overflow:hidden}
+.sc::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--glow2),transparent);opacity:0;transition:opacity .3s}
+.sc:hover{border-color:var(--brd2);transform:translateY(-3px)}
+.sc:hover::before{opacity:1}
+.sc-n{font-family:var(--fh);font-size:2.3rem;color:var(--g);line-height:1}
+.sc-l{font-family:var(--fm);font-size:.6rem;color:var(--tx2);letter-spacing:2px;text-transform:uppercase;margin-top:.3rem}
+
+/* SKILLS */
+.sk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.sk-card{background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:1.3rem;transition:all .3s;position:relative;overflow:hidden}
+.sk-card::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--g),transparent);transform:scaleX(0);transition:transform .4s}
+.sk-card:hover{border-color:rgba(0,255,136,.25);transform:translateY(-3px);box-shadow:var(--sh),0 0 15px var(--glow2)}
+.sk-card:hover::after{transform:scaleX(1)}
+.sk-ico{font-size:1.4rem;margin-bottom:.6rem}
+.sk-name{font-weight:600;font-size:.82rem;color:var(--tx);margin-bottom:.7rem}
+.sk-bg{height:2.5px;background:var(--brd);border-radius:2px;overflow:hidden}
+.sk-bar{height:100%;background:var(--g);width:0;transition:width 1.6s cubic-bezier(.4,0,.2,1);box-shadow:0 0 6px var(--g)}
+.sk-pct{font-family:var(--fm);font-size:.65rem;color:var(--g);margin-top:.35rem;text-align:right}
+.tools-row{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.5rem}
+.tool-p{background:var(--bg3);border:.5px solid var(--brd);border-radius:20px;padding:.4rem 1rem;font-family:var(--fm);font-size:.7rem;color:var(--tx2);transition:all .3s;cursor:default}
+.tool-p:hover{border-color:var(--g);color:var(--g);background:var(--glow2)}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+.svc-card{background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:1.8rem 1.4rem;transition:all .4s;position:relative;overflow:hidden}
+.svc-glow{position:absolute;top:-60%;left:-60%;width:220%;height:220%;background:radial-gradient(circle,var(--glow2),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.svc-card:hover .svc-glow{opacity:1}
+.svc-card:hover{border-color:rgba(0,255,136,.22);transform:translateY(-4px);box-shadow:var(--sh)}
+.svc-ico{font-size:1.8rem;margin-bottom:.8rem;display:block}
+.svc-name{font-family:var(--fh);font-size:1.3rem;letter-spacing:1px;color:var(--tx);margin-bottom:.6rem}
+.svc-desc{color:var(--tx2);font-size:.82rem;line-height:1.75;margin-bottom:1rem}
+.svc-lnk{font-family:var(--fm);font-size:.68rem;color:var(--g);letter-spacing:1px;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:.35rem;transition:gap .2s;cursor:none}
+.svc-lnk:hover{gap:.7rem}
+
+/* PORTFOLIO */
+.pf-filters{display:flex;gap:.5rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.f-btn{background:transparent;border:.5px solid var(--brd);color:var(--tx2);padding:.38rem 1rem;border-radius:20px;font-family:var(--fm);font-size:.68rem;letter-spacing:1px;cursor:none;transition:all .2s}
+.f-btn.on,.f-btn:hover{border-color:var(--g);color:var(--g);background:var(--glow2)}
+.pf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.pf-item{background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;overflow:hidden;transition:all .4s;position:relative;cursor:none}
+.pf-item:hover{border-color:var(--brd2);transform:translateY(-4px);box-shadow:var(--sh),0 0 20px var(--glow2)}
+.pf-img{aspect-ratio:4/3;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;font-size:2.2rem;background:var(--bg4)}
+.pf-img-inner{position:absolute;inset:0;transition:transform .5s cubic-bezier(.4,0,.2,1);display:flex;align-items:center;justify-content:center;font-size:2.2rem}
+.pf-item:hover .pf-img-inner{transform:scale(1.07)}
+.pf-ovl{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;font-family:var(--fh);font-size:.82rem;color:var(--g);letter-spacing:2px;backdrop-filter:blur(3px)}
+.pf-item:hover .pf-ovl{opacity:1}
+.pf-body{padding:.9rem}
+.pf-tags{display:flex;gap:.3rem;flex-wrap:wrap;margin-bottom:.45rem}
+.pf-tag{background:var(--glow2);border:.5px solid var(--brd2);border-radius:10px;padding:.1rem .5rem;font-family:var(--fm);font-size:.58rem;color:var(--g)}
+.pf-title{font-weight:600;font-size:.8rem;color:var(--tx);margin-bottom:.25rem;line-height:1.35}
+.pf-stat{font-family:var(--fm);font-size:.65rem;color:var(--g)}
+.pf-desc{font-size:.73rem;color:var(--tx2);line-height:1.6;margin-top:.25rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* MODAL */
+#modal{position:fixed;inset:0;z-index:9000;display:none;align-items:center;justify-content:center;padding:1rem}
+#modal.open{display:flex}
+#modal-bg{position:absolute;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(14px);animation:fIn .3s ease}
+@keyframes fIn{from{opacity:0}to{opacity:1}}
+#modal-box{position:relative;z-index:1;background:var(--bg2);border:.5px solid var(--brd);border-radius:6px;width:100%;max-width:780px;max-height:90vh;overflow-y:auto;animation:mIn .35s cubic-bezier(.34,1.56,.64,1);scrollbar-width:thin;scrollbar-color:var(--brd) transparent}
+@keyframes mIn{from{opacity:0;transform:scale(.93) translateY(20px)}to{opacity:1;transform:none}}
+.m-img{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-size:4rem;border-radius:5px 5px 0 0;overflow:hidden;position:relative}
+.m-body{padding:1.8rem}
+.m-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem}
+.m-title{font-family:var(--fh);font-size:1.9rem;letter-spacing:1px;color:var(--tx);margin-bottom:.6rem}
+.m-desc{color:var(--tx2);font-size:.88rem;line-height:1.8;margin-bottom:1.4rem}
+.m-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1.4rem}
+.m-metric{background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:.9rem;text-align:center}
+.m-metric-n{font-family:var(--fh);font-size:1.8rem;color:var(--g);line-height:1}
+.m-metric-l{font-family:var(--fm);font-size:.6rem;color:var(--tx2);margin-top:.25rem;letter-spacing:1px}
+.m-close{position:absolute;top:.8rem;right:.8rem;width:34px;height:34px;background:var(--bg3);border:.5px solid var(--brd);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:none;font-size:1rem;color:var(--tx2);transition:all .2s;z-index:2}
+.m-close:hover{border-color:var(--g);color:var(--g);background:var(--glow2);transform:rotate(90deg)}
+
+/* TESTIMONIALS */
+.testi-outer{overflow:hidden;margin-top:2.5rem}
+.testi-track{display:flex;gap:1.2rem;transition:transform .5s cubic-bezier(.4,0,.2,1)}
+.t-card{min-width:310px;max-width:310px;background:var(--glass);backdrop-filter:blur(20px);border:.5px solid var(--brd);border-radius:4px;padding:1.6rem;position:relative;flex-shrink:0}
+.t-card:hover{border-color:var(--brd2)}
+.t-card::before{content:'"';position:absolute;top:.6rem;right:1rem;font-family:var(--fh);font-size:4rem;color:rgba(0,255,136,.06);line-height:1}
+.t-stars{color:var(--g);margin-bottom:.7rem;font-size:.78rem;letter-spacing:1px}
+.t-txt{color:var(--tx2);font-size:.8rem;line-height:1.8;margin-bottom:1.1rem}
+.t-auth{display:flex;align-items:center;gap:.7rem}
+.t-av{width:34px;height:34px;background:var(--glow);border:1px solid var(--brd2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:.85rem;color:var(--g);flex-shrink:0}
+.t-name{font-weight:600;font-size:.8rem;color:var(--tx)}
+.t-role{font-family:var(--fm);font-size:.62rem;color:var(--tx2)}
+.sl-ctrl{display:flex;gap:.6rem;justify-content:center;margin-top:1.5rem}
+.sl-btn{width:34px;height:34px;border:.5px solid var(--brd);background:transparent;color:var(--tx2);border-radius:50%;cursor:none;transition:all .2s;font-size:1rem;display:flex;align-items:center;justify-content:center}
+.sl-btn:hover{border-color:var(--g);color:var(--g);background:var(--glow2)}
+
+/* RESUME */
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:2.5rem}
+.timeline{position:relative;padding-left:1.5rem}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--g),transparent)}
+.tl-item{margin-bottom:1.8rem;position:relative}
+.tl-item::before{content:'';position:absolute;left:-1.84rem;top:5px;width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 8px var(--g)}
+.tl-yr{font-family:var(--fm);font-size:.63rem;color:var(--g);letter-spacing:2px;margin-bottom:.22rem}
+.tl-title{font-weight:600;color:var(--tx);font-size:.86rem;margin-bottom:.12rem}
+.tl-co{font-family:var(--fm);font-size:.68rem;color:var(--tx2)}
+.cert{background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:.85rem 1rem;margin-bottom:.65rem;display:flex;align-items:center;gap:.8rem;transition:all .3s}
+.cert:hover{border-color:var(--brd2);transform:translateX(3px)}
+.cert-ico{font-size:1.2rem;flex-shrink:0}
+.cert-n{font-weight:600;font-size:.82rem;color:var(--tx)}
+.cert-i{font-family:var(--fm);font-size:.62rem;color:var(--tx2)}
+
+/* CONTACT */
+.ct-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;margin-top:2.5rem;align-items:start}
+.ct-items{display:flex;flex-direction:column;gap:.9rem}
+.ct-item{display:flex;align-items:center;gap:.9rem;padding:.9rem 1.1rem;background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;transition:all .3s;text-decoration:none}
+.ct-item:hover{border-color:var(--brd2);transform:translateX(3px)}
+.ct-ic{width:38px;height:38px;background:var(--glow);border:.5px solid var(--brd2);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.ct-lbl{font-family:var(--fm);font-size:.6rem;color:var(--tx2);text-transform:uppercase;letter-spacing:1.5px}
+.ct-val{font-weight:600;font-size:.84rem;color:var(--tx)}
+.socials{display:flex;gap:.6rem;margin-top:1rem}
+.soc-a{width:36px;height:36px;background:var(--bg3);border:.5px solid var(--brd);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:.82rem;text-decoration:none;color:var(--tx2);transition:all .3s;cursor:none}
+.soc-a:hover{border-color:var(--g);color:var(--g);box-shadow:0 0 12px var(--glow);background:var(--glow2)}
+
+/* FORM */
+.f-grp{margin-bottom:.9rem}
+.f-lbl{display:block;font-family:var(--fm);font-size:.63rem;color:var(--tx2);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.32rem}
+.f-inp{width:100%;background:var(--bg3);border:.5px solid var(--brd);border-radius:3px;padding:.8rem 1rem;color:var(--tx);font-family:var(--fb);font-size:.88rem;outline:none;transition:all .3s;-webkit-appearance:none;appearance:none}
+.f-inp:focus{border-color:var(--g);box-shadow:0 0 0 1px rgba(0,255,136,.12)}
+.f-inp::placeholder{color:var(--tx3)}
+textarea.f-inp{resize:vertical;min-height:110px}
+.f-sub{width:100%;background:var(--g);color:#020204;padding:.88rem;font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;border:none;border-radius:3px;cursor:none;transition:all .3s;font-family:var(--fb);margin-top:.4rem}
+.f-sub:hover{box-shadow:0 0 28px rgba(0,255,136,.35);transform:translateY(-1px)}
+.f-sub:disabled{opacity:.6;transform:none;box-shadow:none;cursor:not-allowed}
+.form-note{font-family:var(--fm);font-size:.62rem;color:var(--tx2);margin-top:.5rem;text-align:center}
+.form-success{display:none;background:var(--glow2);border:.5px solid var(--brd2);border-radius:4px;padding:1rem;text-align:center;font-family:var(--fm);font-size:.78rem;color:var(--g);margin-top:.8rem;letter-spacing:.5px}
+.form-error{display:none;background:rgba(255,60,60,.07);border:.5px solid rgba(255,60,60,.3);border-radius:4px;padding:1rem;text-align:center;font-family:var(--fm);font-size:.78rem;color:#ff6b6b;margin-top:.8rem}
+
+/* FOOTER */
+footer{padding:1.8rem 5%;border-top:.5px solid var(--brd);display:flex;align-items:center;justify-content:space-between;background:var(--bg2);transition:background var(--tr)}
+.ft-copy{font-family:var(--fm);font-size:.63rem;color:var(--tx2)}
+.ft-links{display:flex;gap:1.5rem}
+.ft-links a{font-family:var(--fm);font-size:.63rem;color:var(--tx2);text-decoration:none;transition:color .2s;cursor:none}
+.ft-links a:hover{color:var(--g)}
+
+/* WHATSAPP FLOAT */
+.wa{position:fixed;bottom:1.8rem;right:1.8rem;width:48px;height:48px;background:var(--g);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;z-index:900;box-shadow:0 0 20px rgba(0,255,136,.4),0 4px 20px rgba(0,0,0,.3);animation:wf 3s ease-in-out infinite;cursor:none;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.wa:hover{transform:scale(1.12)!important;box-shadow:0 0 32px rgba(0,255,136,.6)!important}
+@keyframes wf{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.wa-tip{position:absolute;right:58px;white-space:nowrap;background:var(--bg2);border:.5px solid var(--brd);border-radius:3px;padding:.3rem .7rem;font-family:var(--fm);font-size:.62rem;color:var(--g);opacity:0;pointer-events:none;transition:opacity .2s;top:50%;transform:translateY(-50%)}
+.wa:hover .wa-tip{opacity:1}
+
+/* REVEALS */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+.rv.on{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}
+
+/* PARTICLES */
+.pt{position:absolute;pointer-events:none;border-radius:50%;animation:ptf linear infinite}
+@keyframes ptf{0%{transform:translateY(0);opacity:0}15%{opacity:.8}85%{opacity:.8}100%{transform:translateY(-320px) translateX(var(--dx));opacity:0}}
+
+/* NOISE OVERLAY */
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");pointer-events:none;z-index:9990;opacity:.3}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .pf-grid{grid-template-columns:repeat(3,1fr)}
+  .sk-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:900px){
+  .nav-links{display:none}.ham{display:flex}
+  section{padding:4.5rem 5%}
+  .hero-wrap{grid-template-columns:1fr;gap:2rem}
+  .profile-card{display:flex;justify-content:center}
+  .profile-img-box{width:190px;height:250px}
+  .exp-badge{top:.7rem;right:-.9rem;font-size:1rem;padding:.38rem .65rem}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .stat-cards{grid-template-columns:repeat(3,1fr)}
+  .sk-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .pf-grid{grid-template-columns:repeat(2,1fr)}
+  .res-grid{grid-template-columns:1fr;gap:2.5rem}
+  .ct-grid{grid-template-columns:1fr;gap:2rem}
+  footer{flex-direction:column;gap:1rem;text-align:center;padding:1.5rem 5%}
+  .hero-stats{gap:1.8rem}
+  .m-metrics{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .pf-grid{grid-template-columns:1fr 1fr}
+  .sk-grid{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .btns{flex-direction:column;gap:.6rem}
+  .btns .btn-p,.btns .btn-o{text-align:center;justify-content:center}
+  nav{padding:.8rem 4%}
+  .m-metrics{grid-template-columns:1fr 1fr}
+  .t-card{min-width:270px;max-width:270px}
+}
+@media(max-width:400px){
+  .stat-cards{grid-template-columns:1fr 1fr}
+  .hero-stats{flex-wrap:wrap;gap:1rem}
+}
+@media(min-width:1400px){
+  .pf-grid{grid-template-columns:repeat(4,1fr)}
+  .sk-grid{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-r"></div>
+<div id="sb"></div>
+<div id="country-bar"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="logo">
+    <img src="images/favicon.jpg" alt="Freelancer Mizan Logo" class="logo-img" loading="eager" width="32" height="32">
+    <span>MR<span style="color:var(--g)">.</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-c">
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark/light mode"></button>
+    <a href="#contact" class="hire-btn">Hire Me</a>
+    <button class="ham" id="ham" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mob-menu">
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#skills" onclick="closeMob()">Skills</a>
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#portfolio" onclick="closeMob()">Work</a>
+  <a href="#resume" onclick="closeMob()">Resume</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="h-grid"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div id="pts"></div>
+  </div>
+  <div class="hero-wrap">
+    <div class="hero-left">
+      <div class="hero-tag">🟢 Available for New Projects</div>
+      <div class="hero-name">MD MIZANUR<span>RAHMAN</span></div>
+      <div class="hero-typed"><span id="typed"></span></div>
+      <p class="hero-desc">Transforming brands through data-driven digital marketing, YouTube SEO mastery, and high-converting ad campaigns. 5+ years. 100+ clients. Real results.</p>
+      <div class="btns">
+        <a href="#portfolio" class="btn-p">View My Work →</a>
+        <a href="#contact" class="btn-o">Start a Project</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hs-num" data-c="5">0</div><div class="hs-lbl">Years Exp</div></div>
+        <div><div class="hs-num" data-c="300">0</div><div class="hs-lbl">Projects</div></div>
+        <div><div class="hs-num" data-c="100">0</div><div class="hs-lbl">Clients</div></div>
+      </div>
+    </div>
+    <!-- ── PROFILE CARD with real photo ── -->
+    <div class="profile-card rv d2">
+      <div class="profile-img-box">
+        <img
+          src="images/profile.jpg"
+          alt="Md Mizanur Rahman — YouTube SEO & Digital Marketing Specialist"
+          class="profile-photo"
+          loading="eager"
+          width="250"
+          height="320"
+          fetchpriority="high"
+        >
+        <div class="profile-scan"></div>
+        <div class="p-glow"></div>
+        <div class="p-badge">🟢 Open to Work</div>
+      </div>
+      <div class="exp-badge">5+ YRS</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq-wrap">
+  <div class="mq-track">
+    <span class="mq-i">YouTube SEO<span>✦</span></span><span class="mq-i">Meta Ads<span>✦</span></span>
+    <span class="mq-i">Google Ads<span>✦</span></span><span class="mq-i">Shopify Design<span>✦</span></span>
+    <span class="mq-i">Video Optimization<span>✦</span></span><span class="mq-i">Keyword Research<span>✦</span></span>
+    <span class="mq-i">Social Media<span>✦</span></span><span class="mq-i">Content Strategy<span>✦</span></span>
+    <span class="mq-i">YouTube SEO<span>✦</span></span><span class="mq-i">Meta Ads<span>✦</span></span>
+    <span class="mq-i">Google Ads<span>✦</span></span><span class="mq-i">Shopify Design<span>✦</span></span>
+    <span class="mq-i">Video Optimization<span>✦</span></span><span class="mq-i">Keyword Research<span>✦</span></span>
+    <span class="mq-i">Social Media<span>✦</span></span><span class="mq-i">Content Strategy<span>✦</span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="alt-bg">
+  <div class="s-label rv">01 — About</div>
+  <div class="s-title rv">THE PERSON BEHIND<br>THE <span>RESULTS</span></div>
+  <div class="about-grid">
+    <div class="rv">
+      <p class="about-p">With <strong>5+ years in digital marketing</strong>, I've built a reputation for delivering measurable results. I specialize in YouTube SEO strategies that dramatically increase visibility, watch time, and subscriber growth for creators and brands worldwide.</p>
+      <p class="about-p">My approach is always <strong>data-first</strong>. I analyze, test, and optimize. Whether it's crafting ad campaigns that convert or building Shopify stores that sell, every move is backed by performance data.</p>
+      <p class="about-p">Having worked with <strong>100+ clients across 20+ countries</strong>, I understand that every business is unique — and I craft custom strategies tailored to your goals, audience, and budget.</p>
+      <div class="stat-cards">
+        <div class="sc rv d1"><div class="sc-n" data-c="5">0</div><div class="sc-l">Yrs Exp</div></div>
+        <div class="sc rv d2"><div class="sc-n" data-c="300">0</div><div class="sc-l">Projects</div></div>
+        <div class="sc rv d3"><div class="sc-n" data-c="100">0</div><div class="sc-l">Clients</div></div>
+      </div>
+    </div>
+    <div class="rv d2" style="display:flex;flex-direction:column;gap:1rem">
+      <div style="background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:1.4rem">
+        <div class="s-label" style="margin-bottom:.8rem">What I Do Best</div>
+        <div style="display:flex;flex-direction:column;gap:.55rem">
+          <div style="display:flex;align-items:center;gap:.8rem;color:var(--tx2);font-size:.84rem"><span style="color:var(--g)">▸</span>YouTube channel growth &amp; monetization</div>
+          <div style="display:flex;align-items:center;gap:.8rem;color:var(--tx2);font-size:.84rem"><span style="color:var(--g)">▸</span>High-ROAS Meta &amp; Google ad campaigns</div>
+          <div style="display:flex;align-items:center;gap:.8rem;color:var(--tx2);font-size:.84rem"><span style="color:var(--g)">▸</span>High-converting Shopify store design</div>
+          <div style="display:flex;align-items:center;gap:.8rem;color:var(--tx2);font-size:.84rem"><span style="color:var(--g)">▸</span>Data-driven keyword &amp; SEO strategy</div>
+          <div style="display:flex;align-items:center;gap:.8rem;color:var(--tx2);font-size:.84rem"><span style="color:var(--g)">▸</span>Social media growth &amp; content planning</div>
+        </div>
+      </div>
+      <div style="background:var(--bg3);border:.5px solid var(--brd);border-radius:4px;padding:1.1rem;display:flex;align-items:center;gap:.9rem">
+        <div style="font-size:1.8rem">⚡</div>
+        <div><div style="font-weight:600;color:var(--tx);font-size:.86rem">Lightning-Fast Response</div><div style="font-family:var(--fm);font-size:.66rem;color:var(--tx2)">Replies within 2 hours — guaranteed</div></div>
+      </div>
+      <a href="https://wa.me/8801891892324?text=Hi%20Mizan!%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" style="background:var(--glow2);border:.5px solid var(--brd2);border-radius:4px;padding:1rem;display:flex;align-items:center;gap:.9rem;text-decoration:none;transition:all .3s">
+        <div style="font-size:1.8rem">💬</div>
+        <div><div style="font-weight:600;color:var(--g);font-size:.86rem">Chat on WhatsApp</div><div style="font-family:var(--fm);font-size:.66rem;color:var(--tx2)">+880 1891 892 324</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="s-label rv">02 — Skills</div>
+  <div class="s-title rv">EXPERTISE &<span> MASTERY</span></div>
+  <p class="s-sub rv">Precision toolkit refined over 5+ years of hands-on work.</p>
+  <div class="sk-grid">
+    <div class="sk-card rv"><div class="sk-ico">📹</div><div class="sk-name">YouTube SEO</div><div class="sk-bg"><div class="sk-bar" data-w="95"></div></div><div class="sk-pct">95%</div></div>
+    <div class="sk-card rv d1"><div class="sk-ico">📱</div><div class="sk-name">Meta Ads</div><div class="sk-bg"><div class="sk-bar" data-w="90"></div></div><div class="sk-pct">90%</div></div>
+    <div class="sk-card rv d2"><div class="sk-ico">🎯</div><div class="sk-name">Google Ads</div><div class="sk-bg"><div class="sk-bar" data-w="88"></div></div><div class="sk-pct">88%</div></div>
+    <div class="sk-card rv d3"><div class="sk-ico">🛍</div><div class="sk-name">Shopify Design</div><div class="sk-bg"><div class="sk-bar" data-w="85"></div></div><div class="sk-pct">85%</div></div>
+    <div class="sk-card rv"><div class="sk-ico">🎬</div><div class="sk-name">Video Optimization</div><div class="sk-bg"><div class="sk-bar" data-w="93"></div></div><div class="sk-pct">93%</div></div>
+    <div class="sk-card rv d1"><div class="sk-ico">🔍</div><div class="sk-name">Keyword Research</div><div class="sk-bg"><div class="sk-bar" data-w="96"></div></div><div class="sk-pct">96%</div></div>
+    <div class="sk-card rv d2"><div class="sk-ico">📊</div><div class="sk-name">Social Media Mktg</div><div class="sk-bg"><div class="sk-bar" data-w="88"></div></div><div class="sk-pct">88%</div></div>
+    <div class="sk-card rv d3"><div class="sk-ico">🎨</div><div class="sk-name">Canva Design</div><div class="sk-bg"><div class="sk-bar" data-w="82"></div></div><div class="sk-pct">82%</div></div>
+  </div>
+  <div class="rv" style="margin-top:2.5rem;padding-top:2rem;border-top:.5px solid var(--brd)">
+    <div class="s-label" style="margin-bottom:1rem">Tool Stack</div>
+    <div class="tools-row">
+      <span class="tool-p">🎯 VidIQ</span><span class="tool-p">🔧 TubeBuddy</span><span class="tool-p">🤖 ChatGPT</span>
+      <span class="tool-p">🎨 Canva</span><span class="tool-p">🛍 Shopify</span><span class="tool-p">📈 Google Ads</span>
+      <span class="tool-p">🔑 KeywordTool.io</span><span class="tool-p">📊 Google Analytics</span><span class="tool-p">📱 Meta Suite</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="alt-bg">
+  <div class="s-label rv">03 — Services</div>
+  <div class="s-title rv">WHAT I<span> DELIVER</span></div>
+  <p class="s-sub rv">End-to-end digital marketing solutions designed to grow your brand and maximize ROI.</p>
+  <div class="svc-grid">
+    <div class="svc-card rv"><div class="svc-glow"></div><span class="svc-ico">📹</span><div class="svc-name">YouTube SEO</div><p class="svc-desc">Full channel optimization — titles, descriptions, tags, thumbnails, and algorithm strategy to maximize organic reach and watch time.</p><a href="#contact" class="svc-lnk">Get Started →</a></div>
+    <div class="svc-card rv d1"><div class="svc-glow"></div><span class="svc-ico">💰</span><div class="svc-name">YouTube Monetization</div><p class="svc-desc">Proven strategies to reach monetization thresholds faster and maximize AdSense revenue through strategic content planning.</p><a href="#contact" class="svc-lnk">Get Started →</a></div>
+    <div class="svc-card rv d2"><div class="svc-glow"></div><span class="svc-ico">🛍</span><div class="svc-name">Shopify Store Design</div><p class="svc-desc">High-converting, visually stunning Shopify stores built for maximum sales — from product pages to checkout flow optimization.</p><a href="#contact" class="svc-lnk">Get Started →</a></div>
+    <div class="svc-card rv"><div class="svc-glow"></div><span class="svc-ico">📱</span><div class="svc-name">Facebook Ads Management</div><p class="svc-desc">Strategic Meta ad campaigns with laser-targeted audience segmentation, creative testing, and ROAS optimization.</p><a href="#contact" class="svc-lnk">Get Started →</a></div>
+    <div class="svc-card rv d1"><div class="svc-glow"></div><span class="svc-ico">🎯</span><div class="svc-name">Google Ads Campaign</div><p class="svc-desc">Search, Display, and Shopping campaigns built to capture high-intent buyers and deliver measurable cost-per-conversion.</p><a href="#contact" class="svc-lnk">Get Started →</a></div>
+    <div class="svc-card rv d2"><div class="svc-glow"></div><span class="svc-ico">📊</span><div class="svc-name">Social Media Marketing</div><p class="svc-desc">Comprehensive strategy across all platforms — content calendars, engagement tactics, and growth-focused campaigns.</p><a href="#contact" class="svc-lnk">Get Started →</a></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="s-label rv">04 — Portfolio</div>
+  <div class="s-title rv">SELECTED<span> WORK</span></div>
+  <p class="s-sub rv">Real projects. Real results. Click any card to explore the full case study.</p>
+  <div class="pf-filters rv">
+    <button class="f-btn on" onclick="pfFilter('all',this)">All</button>
+    <button class="f-btn" onclick="pfFilter('youtube',this)">YouTube SEO</button>
+    <button class="f-btn" onclick="pfFilter('ads',this)">Paid Ads</button>
+    <button class="f-btn" onclick="pfFilter('shopify',this)">Shopify</button>
+  </div>
+  <div class="pf-grid" id="pf-grid"></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testi" class="alt-bg">
+  <div class="s-label rv">05 — Testimonials</div>
+  <div class="s-title rv">CLIENT<span> VOICES</span></div>
+  <div class="testi-outer rv">
+    <div class="testi-track" id="tt">
+      <div class="t-card"><div class="t-stars">★★★★★</div><p class="t-txt">Mizan transformed our YouTube channel from 2K to 48K subscribers in 4 months. His SEO strategy is next-level — every video hit the top 3 search results. An absolute wizard at YouTube growth.</p><div class="t-auth"><div class="t-av">JR</div><div><div class="t-name">James Rivera</div><div class="t-role">YouTuber — Tech Reviews, USA</div></div></div></div>
+      <div class="t-card"><div class="t-stars">★★★★★</div><p class="t-txt">Our Facebook ad ROAS went from 2x to 7x after Mizan took over management. He truly understands audience psychology and creative strategy. Best investment we've made for our brand.</p><div class="t-auth"><div class="t-av">SA</div><div><div class="t-name">Sophia Andersen</div><div class="t-role">E-commerce Founder, Denmark</div></div></div></div>
+      <div class="t-card"><div class="t-stars">★★★★★</div><p class="t-txt">The Shopify store Mizan built doubled our conversion rate in the first month. His eye for design combined with buyer psychology knowledge is remarkable. Highly recommended.</p><div class="t-auth"><div class="t-av">AK</div><div><div class="t-name">Ahmed Al-Khalidi</div><div class="t-role">CEO — Organic Skincare, UAE</div></div></div></div>
+      <div class="t-card"><div class="t-stars">★★★★★</div><p class="t-txt">Mizan's Google Ads campaign generated 3x more qualified leads — at half the cost. His data-driven approach and transparent reporting made everything seamless.</p><div class="t-auth"><div class="t-av">PC</div><div><div class="t-name">Priya Chandran</div><div class="t-role">Marketing Director, India</div></div></div></div>
+      <div class="t-card"><div class="t-stars">★★★★★</div><p class="t-txt">We went from 500 to 15,000 monthly website visitors in 60 days. The content and keyword research Mizan provided was incredibly thorough and highly effective.</p><div class="t-auth"><div class="t-av">MK</div><div><div class="t-name">Marcus Klein</div><div class="t-role">SaaS Founder, Germany</div></div></div></div>
+    </div>
+    <div class="sl-ctrl">
+      <button class="sl-btn" onclick="slide(-1)">←</button>
+      <button class="sl-btn" onclick="slide(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <div class="s-label rv">06 — Resume</div>
+  <div class="s-title rv">EXPERIENCE &<span> CREDENTIALS</span></div>
+  <div class="res-grid">
+    <div class="rv">
+      <div class="s-label" style="margin-bottom:1.2rem">Work History</div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-yr">2021 — Present</div><div class="tl-title">Senior YouTube SEO Specialist</div><div class="tl-co">Freelance — Global Clients</div></div>
+        <div class="tl-item"><div class="tl-yr">2020 — 2021</div><div class="tl-title">Digital Marketing Manager</div><div class="tl-co">Digital Growth Agency, Dhaka</div></div>
+        <div class="tl-item"><div class="tl-yr">2019 — 2020</div><div class="tl-title">Social Media &amp; Ads Specialist</div><div class="tl-co">E-commerce Startup, Bangladesh</div></div>
+        <div class="tl-item"><div class="tl-yr">2018 — 2019</div><div class="tl-title">YouTube Content Strategist</div><div class="tl-co">Media Production House</div></div>
+      </div>
+    </div>
+    <div class="rv d2">
+      <div class="s-label" style="margin-bottom:1.2rem">Certifications</div>
+      <div class="cert"><div class="cert-ico">🏆</div><div><div class="cert-n">Google Ads Certified</div><div class="cert-i">Google — 2023</div></div></div>
+      <div class="cert"><div class="cert-ico">🎯</div><div><div class="cert-n">Meta Blueprint Certification</div><div class="cert-i">Meta — 2023</div></div></div>
+      <div class="cert"><div class="cert-ico">📹</div><div><div class="cert-n">YouTube Creator Academy</div><div class="cert-i">Google — 2022</div></div></div>
+      <div class="cert"><div class="cert-ico">📊</div><div><div class="cert-n">HubSpot Digital Marketing</div><div class="cert-i">HubSpot — 2022</div></div></div>
+      <div class="cert"><div class="cert-ico">🛍</div><div><div class="cert-n">Shopify Partner Certified</div><div class="cert-i">Shopify — 2021</div></div></div>
+      <div style="margin-top:1.4rem"><a href="#" class="btn-p" style="display:inline-flex">⬇ Download CV</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="alt-bg">
+  <div class="s-label rv">07 — Contact</div>
+  <div class="s-title rv">LET'S BUILD<span> TOGETHER</span></div>
+  <p class="s-sub rv">Ready to grow your brand? Let's craft a strategy that delivers real results.</p>
+  <div class="ct-grid">
+    <div class="ct-items rv">
+      <a href="mailto:mizanur@gmail.com" class="ct-item">
+        <div class="ct-ic">📧</div>
+        <div><div class="ct-lbl">Email</div><div class="ct-val">mizanur@gmail.com</div></div>
+      </a>
+      <a href="https://wa.me/8801891892324?text=Hi%20Mizan!%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="ct-item">
+        <div class="ct-ic">💬</div>
+        <div><div class="ct-lbl">WhatsApp</div><div class="ct-val">+880 1891 892 324</div></div>
+      </a>
+      <div class="ct-item">
+        <div class="ct-ic">📍</div>
+        <div><div class="ct-lbl">Location</div><div class="ct-val">Dhaka, Bangladesh 🇧🇩</div></div>
+      </div>
+      <div class="ct-item">
+        <div class="ct-ic">⏰</div>
+        <div><div class="ct-lbl">Response Time</div><div class="ct-val">Within 2 hours</div></div>
+      </div>
+      <div class="socials">
+        <a href="#" class="soc-a" title="LinkedIn" aria-label="LinkedIn">in</a>
+        <a href="#" class="soc-a" title="YouTube" aria-label="YouTube">▶</a>
+        <a href="#" class="soc-a" title="Twitter/X" aria-label="Twitter">𝕏</a>
+        <a href="#" class="soc-a" title="Fiverr" aria-label="Fiverr">F</a>
+        <a href="#" class="soc-a" title="Upwork" aria-label="Upwork">U</a>
+      </div>
+    </div>
+
+    <!-- CONTACT FORM — Formspree endpoint: xjgzaznq → your Gmail -->
+    <div class="rv d2">
+      <form id="contact-form" action="https://formspree.io/f/xjgzaznq" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="New Portfolio Inquiry — Md Mizanur Rahman">
+        <div class="f-grp">
+          <label class="f-lbl" for="fname">Your Name</label>
+          <input type="text" id="fname" name="name" class="f-inp" placeholder="John Doe" required autocomplete="name">
+        </div>
+        <div class="f-grp">
+          <label class="f-lbl" for="femail">Email Address</label>
+          <input type="email" id="femail" name="email" class="f-inp" placeholder="john@company.com" required autocomplete="email">
+        </div>
+        <div class="f-grp">
+          <label class="f-lbl" for="fwa">WhatsApp Number (Optional)</label>
+          <input type="tel" id="fwa" name="whatsapp" class="f-inp" placeholder="+1 234 567 8900" autocomplete="tel">
+        </div>
+        <div class="f-grp">
+          <label class="f-lbl" for="fservice">Service Needed</label>
+          <select id="fservice" name="service" class="f-inp">
+            <option value="" disabled selected>Select a service</option>
+            <option>YouTube SEO Optimization</option>
+            <option>YouTube Monetization</option>
+            <option>Shopify Store Design</option>
+            <option>Facebook Ads Management</option>
+            <option>Google Ads Campaign</option>
+            <option>Social Media Marketing</option>
+            <option>Full Digital Marketing Package</option>
+          </select>
+        </div>
+        <div class="f-grp">
+          <label class="f-lbl" for="fmsg">Project Details</label>
+          <textarea id="fmsg" name="message" class="f-inp" placeholder="Tell me about your project, goals, and timeline..." required></textarea>
+        </div>
+        <button type="submit" class="f-sub" id="submit-btn">SEND MESSAGE →</button>
+        <p class="form-note">🔒 Secure & private. Reply within 2 hours.</p>
+        <div class="form-success" id="form-success">✅ Message sent! I'll reply within 2 hours.</div>
+        <div class="form-error" id="form-error">❌ Something went wrong. Please try WhatsApp instead.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="#hero" class="logo" style="font-size:1.2rem">
+    <img src="images/favicon.jpg" alt="Freelancer Mizan" class="logo-img" loading="lazy" width="28" height="28">
+    MR<span>.</span>
+  </a>
+  <div class="ft-copy">© 2025 Md Mizanur Rahman — Freelancer Mizan. All rights reserved.</div>
+  <div class="ft-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<!-- WhatsApp Float +8801891892324 -->
+<a href="https://wa.me/8801891892324?text=Hi%20Mizan!%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="wa" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+  <span class="wa-tip">Chat with Mizan 💬</span>
+  💬
+</a>
+
+<!-- MODAL -->
+<div id="modal" role="dialog" aria-modal="true" aria-label="Project case study">
+  <div id="modal-bg" onclick="closeModal()"></div>
+  <div id="modal-box">
+    <button class="m-close" onclick="closeModal()" aria-label="Close">✕</button>
+    <div class="m-img" id="m-img"></div>
+    <div class="m-body">
+      <div class="m-tags" id="m-tags"></div>
+      <div class="m-title" id="m-title"></div>
+      <p class="m-desc" id="m-desc"></p>
+      <div class="m-metrics" id="m-metrics"></div>
+      <a href="#contact" class="btn-p" onclick="closeModal()">Discuss This Project →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ═══ PORTFOLIO DATA ═══ */
+const PROJECTS=[
+  {cat:'youtube',ico:'🎬',bg:'linear-gradient(135deg,#0a1628,#0d0f18)',title:'Gaming Channel: 0 → 50K Subs',tags:['YouTube SEO','Monetization'],desc:'Full SEO overhaul — optimized 60+ videos, redesigned thumbnails, and built a keyword strategy around trending topics. Channel hit monetization threshold in 4 months and grew from 2K to 50K subscribers organically.',metrics:[{n:'50K',l:'Subscribers'},{n:'340%',l:'View Growth'},{n:'4 Mo',l:'To Monetize'}]},
+  {cat:'ads',ico:'📱',bg:'linear-gradient(135deg,#0d1a0d,#0d0f18)',title:'Fashion Brand: 8.5x ROAS',tags:['Meta Ads','E-commerce'],desc:'End-to-end Facebook & Instagram strategy for a fashion brand. Built custom audiences, tested 40+ creatives, and scaled winning ad sets. Generated $120K revenue in 30 days with 8.5x return on ad spend.',metrics:[{n:'8.5x',l:'ROAS'},{n:'$120K',l:'Revenue'},{n:'30d',l:'Duration'}]},
+  {cat:'shopify',ico:'🛍',bg:'linear-gradient(135deg,#1a1000,#0d0f18)',title:'Skincare Store Redesign',tags:['Shopify','UX Design'],desc:'Complete Shopify redesign for a premium skincare brand — new theme, optimized product pages, streamlined checkout, and trust-building elements. Conversion rate jumped 67% in the first month post-launch.',metrics:[{n:'67%',l:'Conv. Boost'},{n:'2.3x',l:'AOV Increase'},{n:'#1',l:'Page Speed'}]},
+  {cat:'youtube',ico:'📈',bg:'linear-gradient(135deg,#001a1a,#0d0f18)',title:'Tech Review: 1M View Video',tags:['YouTube SEO','Analytics'],desc:'Strategic SEO for a tech review channel — identified high-opportunity keywords, rebuilt title/description templates, and optimized thumbnails for CTR. One video reached 1M views organically within 60 days.',metrics:[{n:'1M+',l:'Views'},{n:'520%',l:'Watch Time'},{n:'Top 3',l:'Search Rank'}]},
+  {cat:'ads',ico:'🎯',bg:'linear-gradient(135deg,#1a0010,#0d0f18)',title:'Real Estate: 45 Leads/Month',tags:['Google Ads','Lead Gen'],desc:'Built and managed a Google Ads campaign for a real estate agency targeting high-intent buyers. Optimized Quality Scores, wrote 40+ ad copies, A/B tested landing pages, and reduced cost per lead by 62%.',metrics:[{n:'45',l:'Leads/Mo'},{n:'62%',l:'CPL Drop'},{n:'8.2',l:'Q-Score'}]},
+  {cat:'shopify',ico:'🚀',bg:'linear-gradient(135deg,#0a001a,#0d0f18)',title:'Supplement Brand: $80K Month 1',tags:['Shopify','Google Ads'],desc:'Complete digital setup from zero — Shopify store build, Google Shopping campaign, and Meta ads. Generated $80K revenue in the first month with a 4x ROAS from day one of launch.',metrics:[{n:'$80K',l:'Month 1 Rev'},{n:'4x',l:'ROAS'},{n:'Zero',l:'Prior Presence'}]},
+  {cat:'youtube',ico:'🎵',bg:'linear-gradient(135deg,#1a0a00,#0d0f18)',title:'Music Channel: 500 → 25K Subs',tags:['YouTube SEO','Shorts'],desc:'Grew a music channel from 500 to 25K subscribers through playlist SEO, end screen optimization, and a viral Shorts strategy driving massive organic discovery.',metrics:[{n:'25K',l:'Subscribers'},{n:'500%',l:'Growth'},{n:'3M+',l:'Total Views'}]},
+  {cat:'ads',ico:'💊',bg:'linear-gradient(135deg,#001a00,#0d0f18)',title:'Health Brand: $30K/mo Scale',tags:['Meta Ads','Health'],desc:'Managed a $30K/month Meta ad budget for a health supplement brand. Scaled from $5K to $30K monthly spend while maintaining 5.2x ROAS through systematic creative testing.',metrics:[{n:'5.2x',l:'ROAS'},{n:'$30K',l:'Mo. Spend'},{n:'22%',l:'CTR Lift'}]},
+];
+
+let activeFilter='all';
+function renderPortfolio(){
+  const g=document.getElementById('pf-grid');
+  const items=activeFilter==='all'?PROJECTS:PROJECTS.filter(p=>p.cat===activeFilter);
+  g.innerHTML=items.map((p,i)=>{
+    const idx=PROJECTS.indexOf(p);
+    const dl=['','d1','d2','d3'][i%4];
+    return `<div class="pf-item rv${dl?' '+dl:''}" onclick="openModal(${idx})" role="button" tabindex="0" aria-label="View ${p.title} case study">
+      <div class="pf-img" style="background:${p.bg}">
+        <div class="pf-img-inner">${p.ico}</div>
+        <div class="pf-ovl">VIEW CASE →</div>
+      </div>
+      <div class="pf-body">
+        <div class="pf-tags">${p.tags.map(t=>`<span class="pf-tag">${t}</span>`).join('')}</div>
+        <div class="pf-title">${p.title}</div>
+        <div class="pf-stat">${p.metrics[0].n} ${p.metrics[0].l}</div>
+        <div class="pf-desc">${p.desc}</div>
+      </div>
+    </div>`;
+  }).join('');
+  requestAnimationFrame(triggerReveals);
+}
+renderPortfolio();
+
+function pfFilter(cat,btn){
+  activeFilter=cat;
+  document.querySelectorAll('.f-btn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  renderPortfolio();
+}
+
+/* ═══ MODAL ═══ */
+function openModal(i){
+  const p=PROJECTS[i];
+  document.getElementById('m-img').innerHTML=`<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;background:${p.bg}">${p.ico}</div>`;
+  document.getElementById('m-tags').innerHTML=p.tags.map(t=>`<span class="pf-tag">${t}</span>`).join('');
+  document.getElementById('m-title').textContent=p.title;
+  document.getElementById('m-desc').textContent=p.desc;
+  document.getElementById('m-metrics').innerHTML=p.metrics.map(m=>`<div class="m-metric"><div class="m-metric-n">${m.n}</div><div class="m-metric-l">${m.l}</div></div>`).join('');
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+/* ═══ THEME ═══ */
+const html=document.documentElement;
+const initTheme=localStorage.getItem('mmr-theme')||(window.matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');
+html.setAttribute('data-theme',initTheme);
+document.getElementById('themeBtn').addEventListener('click',()=>{
+  const next=html.getAttribute('data-theme')==='dark'?'light':'dark';
+  html.setAttribute('data-theme',next);
+  localStorage.setItem('mmr-theme',next);
+});
+
+/* ═══ CURSOR ═══ */
+const cur=document.getElementById('cur'),cr=document.getElementById('cur-r');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+(function animC(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cr.style.left=rx+'px';cr.style.top=ry+'px';requestAnimationFrame(animC);})();
+document.querySelectorAll('a,button,.pf-item,.sk-card,.svc-card,.t-card,.tool-p,.f-btn,.cert,.sc').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='18px';cur.style.height='18px';cr.style.width='48px';cr.style.height='48px';cr.style.borderColor='rgba(0,255,136,.6)';});
+  el.addEventListener('mouseleave',()=>{cur.style.width='10px';cur.style.height='10px';cr.style.width='34px';cr.style.height='34px';cr.style.borderColor='rgba(0,255,136,.4)';});
+});
+
+/* ═══ SCROLL & REVEALS ═══ */
+function triggerReveals(){
+  document.querySelectorAll('.rv').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight-50)el.classList.add('on');});
+  document.querySelectorAll('.sk-bar').forEach(b=>{if(b.closest('.sk-card').getBoundingClientRect().top<window.innerHeight)b.style.width=b.dataset.w+'%';});
+  document.querySelectorAll('[data-c]').forEach(el=>{
+    if(el.getBoundingClientRect().top<window.innerHeight&&!el.dataset.done){
+      el.dataset.done=1;const t=+el.dataset.c;let c=0;
+      const iv=setInterval(()=>{c=Math.min(c+t/50,t);el.textContent=Math.round(c)+'+';if(c>=t)clearInterval(iv);},28);
+    }
+  });
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    const s=document.querySelector(a.getAttribute('href'));
+    if(s){const r=s.getBoundingClientRect();a.classList.toggle('act',r.top<=100&&r.bottom>=100);}
+  });
+}
+window.addEventListener('scroll',()=>{
+  const p=window.scrollY/(document.body.scrollHeight-window.innerHeight)*100;
+  document.getElementById('sb').style.width=p+'%';
+  triggerReveals();
+},{passive:true});
+setTimeout(triggerReveals,300);
+
+/* ═══ TYPEWRITER ═══ */
+const phrases=['YouTube Video SEO Specialist','Social Media Marketer','Meta Ads Specialist','Google Ads Specialist','Shopify Store Designer'];
+let pi=0,ci=0,del=false;
+const typed=document.getElementById('typed');
+function type(){
+  const w=phrases[pi];
+  if(!del){typed.textContent=w.slice(0,++ci);if(ci===w.length){del=true;setTimeout(type,2200);return;}}
+  else{typed.textContent=w.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%phrases.length;}}
+  setTimeout(type,del?55:95);
+}
+type();
+
+/* ═══ PARTICLES ═══ */
+(function(){
+  const c=document.getElementById('pts');
+  c.style.cssText='position:absolute;inset:0;pointer-events:none;overflow:hidden';
+  for(let i=0;i<18;i++){
+    const p=document.createElement('div');const sz=Math.random()*2.5+1;
+    p.className='pt';
+    p.style.cssText=`width:${sz}px;height:${sz}px;background:rgba(0,255,136,${Math.random()*.3+.08});left:${Math.random()*100}%;bottom:${Math.random()*20}%;animation-duration:${Math.random()*12+7}s;animation-delay:${Math.random()*8}s;--dx:${(Math.random()-.5)*150}px`;
+    c.appendChild(p);
+  }
+})();
+
+/* ═══ TESTIMONIALS SLIDER ═══ */
+let si=0;
+const tt=document.getElementById('tt');
+function slide(d){
+  const max=tt.querySelectorAll('.t-card').length-2;
+  si=Math.max(0,Math.min(max,si+d));
+  tt.style.transform=`translateX(calc(-${si}*(310px + 1.2rem)))`;
+}
+let as=setInterval(()=>{if(si>=tt.querySelectorAll('.t-card').length-2)si=-1;slide(1);},4500);
+tt.addEventListener('mouseenter',()=>clearInterval(as));
+tt.addEventListener('mouseleave',()=>{as=setInterval(()=>{if(si>=tt.querySelectorAll('.t-card').length-2)si=-1;slide(1);},4500);});
+
+/* ═══ HAMBURGER ═══ */
+const ham=document.getElementById('ham'),mob=document.getElementById('mob-menu');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open');});
+function closeMob(){ham.classList.remove('open');mob.classList.remove('open');}
+
+/* ═══ COUNTRY DETECTION ═══ */
+(async function(){
+  const FLAGS={BD:'🇧🇩',US:'🇺🇸',GB:'🇬🇧',IN:'🇮🇳',SA:'🇸🇦',AE:'🇦🇪',PK:'🇵🇰',CA:'🇨🇦',AU:'🇦🇺',DE:'🇩🇪',FR:'🇫🇷',SG:'🇸🇬',MY:'🇲🇾',NG:'🇳🇬',PH:'🇵🇭',ID:'🇮🇩',TR:'🇹🇷',EG:'🇪🇬',KW:'🇰🇼',QA:'🇶🇦',JP:'🇯🇵',KR:'🇰🇷',CN:'🇨🇳',BR:'🇧🇷',MX:'🇲🇽',ZA:'🇿🇦',IT:'🇮🇹',ES:'🇪🇸',NL:'🇳🇱',SE:'🇸🇪'};
+  try{
+    const r=await fetch('https://ipapi.co/json/');
+    if(!r.ok)throw new Error();
+    const d=await r.json();
+    if(d.country_name){
+      const flag=FLAGS[d.country_code]||'🌍';
+      const bar=document.getElementById('country-bar');
+      bar.innerHTML=`${flag}&nbsp; Welcome, visitor from <strong>${d.country_name}</strong> — Thanks for stopping by!`;
+      bar.style.display='block';
+    }
+  }catch(e){
+    try{
+      const cc=(navigator.language||'').split('-')[1]||'';
+      if(cc&&FLAGS[cc]){
+        const bar=document.getElementById('country-bar');
+        bar.innerHTML=`${FLAGS[cc]}&nbsp; Welcome! Thanks for visiting Md Mizanur Rahman's portfolio.`;
+        bar.style.display='block';
+      }
+    }catch(e2){}
+  }
+})();
+
+/* ═══ CONTACT FORM — Formspree xjgzaznq ═══ */
+document.getElementById('contact-form').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=document.getElementById('submit-btn');
+  const ok=document.getElementById('form-success');
+  const err=document.getElementById('form-error');
+  btn.disabled=true;btn.textContent='SENDING...';
+  ok.style.display='none';err.style.display='none';
+  try{
+    const res=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}});
+    if(res.ok){
+      btn.textContent='✅ SENT!';ok.style.display='block';
+      this.reset();
+      setTimeout(()=>{btn.textContent='SEND MESSAGE →';btn.disabled=false;ok.style.display='none';},6000);
+    }else throw new Error();
+  }catch(er){
+    btn.textContent='SEND MESSAGE →';btn.disabled=false;err.style.display='block';
+    setTimeout(()=>{err.style.display='none';},5000);
+  }
+});
+</script>
+</body>
+</html>
